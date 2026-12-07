@@ -4,7 +4,7 @@ This repo hosts the Business-Class.com link-in-bio page on GitHub Pages:
 https://businessclasspromos.github.io/
 
 ## How it works
-- `promos.json` holds the page content: header text, the CTA button, social links and the promo list (newest first).
+- `promos.json` holds the page content: `page_title` (browser tab and share preview title), header text, the CTA button, social links and the promo list (newest first).
 - `build.py` turns `promos.json` into `index.html`. Never edit `index.html` by hand; edit `promos.json` and run `python3 build.py`.
 - Promo images live in `assets/promos/<id>.jpg`, 1200px wide, 16:9 (1200x675), JPEG quality ~84, ideally under 250 KB.
 - Pushing to `main` publishes the page automatically (GitHub Pages, deploy from branch).
