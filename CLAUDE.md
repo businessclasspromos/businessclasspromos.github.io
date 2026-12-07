@@ -1,7 +1,7 @@
 # Business-Class.com link-in-bio page
 
 This repo hosts the Business-Class.com link-in-bio page on GitHub Pages:
-https://business-class-promos.github.io/
+https://businessclasspromos.github.io/
 
 ## How it works
 - `promos.json` holds the page content: header text, the CTA button, social links and the promo list (newest first).
