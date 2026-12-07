@@ -1,0 +1,34 @@
+# Business-Class.com link-in-bio page
+
+This repo hosts the Business-Class.com link-in-bio page on GitHub Pages:
+https://adrianaarnaut7.github.io/business-class-links/
+
+## How it works
+- `promos.json` holds the page content: header text, the CTA button, social links and the promo list (newest first).
+- `build.py` turns `promos.json` into `index.html`. Never edit `index.html` by hand; edit `promos.json` and run `python3 build.py`.
+- Promo images live in `assets/promos/<id>.jpg`, 1200px wide, 16:9 (1200x675), JPEG quality ~84, ideally under 250 KB.
+- Pushing to `main` publishes the page automatically (GitHub Pages, deploy from branch).
+
+## Adding a promo
+Add an entry at the TOP of `promos[]` in `promos.json`:
+
+```json
+{
+  "id": "promo-slug-from-the-url",
+  "added": "YYYY-MM-DD",
+  "title": "Short headline, used as the image alt text",
+  "text": "Caption shown under the image, 1-3 sentences in the brand voice: emoji opener, fare 'from $X*', 'save up to 60%', routes, and the dedicated travel advisor.",
+  "url": "https://www.business-class.com/promo/<slug>?utm_source=buffer&utm_medium=social&utm_campaign=<campaign_name>",
+  "image": "assets/promos/<id>.jpg"
+}
+```
+
+Rules:
+- URL: no spaces anywhere. UTM format is `utm_source=buffer&utm_medium=social&utm_campaign=<snake_case_campaign>`.
+- Prices and discounts must match the promo landing page exactly. Never invent a fare. Keep the `*` after prices.
+- Don't add a promo whose URL is already on the page.
+- Image: use the image given with the promo. Otherwise use the landing page's og:image. Resize or crop to 1200x675 JPEG.
+- Then run `python3 build.py`, check that `index.html` lists the new promo, and commit with a message like `Add promo: <title>`.
+
+## Removing a promo
+Delete its entry from `promos.json` and its image from `assets/promos/`, then rebuild.

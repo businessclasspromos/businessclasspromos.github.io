@@ -1,0 +1,201 @@
+{
+  "title": "Business-Class.com",
+  "tagline": "We're on a mission to make business class travel accessible to all. ✈️ The lowest prices: save up to 60%* OFF on flights to any destination!",
+  "site_url": "https://adrianaarnaut7.github.io/business-class-links/",
+  "cta": {
+    "label": "Find your next Business Class flight",
+    "url": "https://www.business-class.com/?utm_source=buffer&utm_medium=social&utm_campaign=bio&utm_content=june10"
+  },
+  "social": [
+    {
+      "name": "Twitter",
+      "url": "https://x.com/businessclasson"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/onbusinessclass"
+    },
+    {
+      "name": "Threads",
+      "url": "https://www.threads.com/@onbusinessclass"
+    }
+  ],
+  "promos": [
+    {
+      "id": "black-friday-2026",
+      "added": "2026-12-04",
+      "title": "Black Friday Business Class Extended, up to 70% off",
+      "text": "🖤✈️ Black Friday is extended! Save up to 70% on round-trip Business Class, with Dubai from $2,745* and London from $2,765*. Limited-time fares, plus a dedicated travel advisor to help you book the right flight.",
+      "url": "https://www.business-class.com/promo/black-friday-2026?utm_source=buffer&utm_medium=social&utm_campaign=black_friday_26",
+      "image": "assets/promos/black-friday-2026.jpg"
+    },
+    {
+      "id": "american-airlines-business-class-europe-sale",
+      "added": "2026-12-03",
+      "title": "American Airlines Business Class to Europe from $2,409* round-trip",
+      "text": "✈️ Fly American Airlines Business Class to Europe from $2,409* round-trip and save up to 60% on select routes, including Madrid, London and Paris. 🌍 A dedicated travel advisor takes care of the details, before and after you book.",
+      "url": "https://www.business-class.com/promo/american-airlines-business-class-europe-sale?utm_source=buffer&utm_medium=social&utm_campaign=aa_europe",
+      "image": "assets/promos/american-airlines-business-class-europe-sale.jpg"
+    },
+    {
+      "id": "tt2026-business-class-oneworld-sale",
+      "added": "2026-12-01",
+      "title": "Business Class across the oneworld® alliance, with fares from $2,405",
+      "text": "🌍✈️ Travel Tuesday is here: save up to 60% on round-trip Business Class across the oneworld® alliance, with fares from $2,405*. Fly American Airlines, Qatar Airways, Cathay Pacific and more, with a dedicated travel advisor guiding your 2027 plans.",
+      "url": "https://www.business-class.com/promo/tt2026-business-class-oneworld-sale?utm_source=buffer&utm_medium=social&utm_campaign=travel_tuesday_26",
+      "image": "assets/promos/tt2026-business-class-oneworld-sale.jpg"
+    },
+    {
+      "id": "black-friday-2026-2026-11-23",
+      "added": "2026-11-23",
+      "title": "Black friday business class fares up to 70% off",
+      "text": "🛫 Black Friday got priority boarding: save up to 70% on select round-trip Business Class fares to Europe, Asia, Africa, Oceania and beyond, November 23–30. Why wait for Friday? Our dedicated travel advisors will help you find the right flight.",
+      "url": "https://www.business-class.com/promo/black-friday-2026?utm_source=buffer&utm_medium=social&utm_campaign=black_friday_26",
+      "image": "assets/promos/black-friday-2026-2026-11-23.jpg"
+    },
+    {
+      "id": "no-off-season-business-class-sale",
+      "added": "2026-11-19",
+      "title": "Business Class fares for every season",
+      "text": "🌍✈️ There's no off-season in Business Class: save up to 60% on round-trip fares from $2,489*, from winter in the Maldives to spring in Tokyo. Pick your season and let a dedicated travel advisor handle the rest.",
+      "url": "https://www.business-class.com/promo/no-off-season-business-class-sale?utm_source=buffer&utm_medium=social&utm_campaign=no_off_season",
+      "image": "assets/promos/no-off-season-business-class-sale.jpg"
+    },
+    {
+      "id": "one-way-sale-november",
+      "added": "2026-11-17",
+      "title": "One way Business Class fares",
+      "text": "✈️ One way, way less: Business Class fares from $1,329* with up to 60% off select routes from the U.S. Fly to London, Tokyo and beyond with American Airlines, Delta, Lufthansa & more, with a dedicated travel advisor handling every detail.",
+      "url": "https://www.business-class.com/promo/one-way-sale-november?utm_source=buffer&utm_medium=social&utm_campaign=one_way_nov",
+      "image": "assets/promos/one-way-sale-november.jpg"
+    },
+    {
+      "id": "non-stop-november-sale",
+      "added": "2026-11-12",
+      "title": "Non-stop business class flights",
+      "text": "⚡✈️ Fly non-stop in Business Class from major U.S. airports with round-trip fares from $1,275* and savings of up to 60% on select routes. Paris, London, Tokyo and more with no connections, plus a dedicated travel advisor handling every detail.",
+      "url": "https://www.business-class.com/promo/non-stop-november-sale?utm_source=buffer&utm_medium=social&utm_campaign=nonstops_nov",
+      "image": "assets/promos/non-stop-november-sale.jpg"
+    },
+    {
+      "id": "star-alliance-clearance",
+      "added": "2026-11-10",
+      "title": "Star Alliance Business Class clearance",
+      "text": "⭐✈️ Star Alliance Business Class clearance: save up to 60% on round-trip fares from $2,455* to destinations like Lisbon and Tokyo, flying Turkish Airlines, United, SWISS and more. Your dedicated travel advisor handles every detail, from quote to takeoff.",
+      "url": "https://www.business-class.com/promo/star-alliance-clearance?utm_source=buffer&utm_medium=social&utm_campaign=star_alliance_nov",
+      "image": "assets/promos/star-alliance-clearance.jpg"
+    },
+    {
+      "id": "premium-calendar-december",
+      "added": "2026-11-09",
+      "title": "December 2026 travel calendar",
+      "text": "✈️ Your December 2026 travel calendar is here: Business Class fares from $1,249* to Champions League nights in Barcelona and London, Junkanoo in Nassau, Salzburg's Christmas market and more. Pick your event and a dedicated travel advisor will plan the journey around it. 🎄",
+      "url": "https://www.business-class.com/promo/premium-calendar-december?utm_source=buffer&utm_medium=social&utm_campaign=premium_calendar_december",
+      "image": "assets/promos/premium-calendar-december.jpg"
+    },
+    {
+      "id": "american-airlines-business-class-sale",
+      "added": "2026-11-03",
+      "title": "American Airlines business class promo fares",
+      "text": "✈️ Save up to 60% on American Airlines Business Class, with round-trip fares from $2,355* to Madrid plus great deals to Paris, Tokyo and beyond. Enjoy Flagship® Business dining and lounge access on eligible flights, with a dedicated travel advisor handling every detail.",
+      "url": "https://www.business-class.com/promo/american-airlines-business-class-sale?utm_source=buffer&utm_medium=social&utm_campaign=american_airlines_nov",
+      "image": "assets/promos/american-airlines-business-class-sale.jpg"
+    },
+    {
+      "id": "lie-flat-business-class-sale",
+      "added": "2026-10-27",
+      "title": "Lie flat business class sale",
+      "text": "🌙✈️ Sleep your way across the world: round-trip Business Class with fully lie-flat seats from $3,319* and savings of up to 60%. Tokyo, Singapore, Sydney and more, with a dedicated travel advisor taking care of every detail from booking to arrival.",
+      "url": "https://www.business-class.com/promo/lie-flat-business-class-sale?utm_source=buffer&utm_medium=social&utm_campaign=lie_flat",
+      "image": "assets/promos/lie-flat-business-class-sale.jpg"
+    },
+    {
+      "id": "turkish-airlines-business-class",
+      "added": "2026-10-20",
+      "title": "Business-Class.com is now a direct partner of Turkish Airlines",
+      "text": "🌍✈️ Business-Class.com is now a direct partner of Turkish Airlines, giving you access to exclusive Business Class fares and additional options across one of the world’s largest airline networks. From 14 U.S. gateways, Turkish Airlines flies nonstop to Istanbul and connects onward to 133 countries across six continents. You also get clearer fare details, guidance from a dedicated advisor, and 24/7 support before and after booking. Your next Turkish Airlines journey now comes with a little more inside access.",
+      "url": "https://www.business-class.com/promo/turkish-airlines-business-class?utm_source=buffer&utm_medium=social&utm_campaign=turkish_october",
+      "image": "assets/promos/turkish-airlines-business-class.jpg"
+    },
+    {
+      "id": "ski-season-business-class-sale",
+      "added": "2026-10-15",
+      "title": "Ski season Business Class fares",
+      "text": "⛷️ Ski season is calling! ❄️ Fly Business Class to Europe's top winter destinations with savings of up to 60%. 🌍✈️ From the Swiss Alps to the slopes of Italy, Austria, and France, our Early Booking Ski Season Sale brings you special round-trip Business Class fares for December through March, starting from just $1,609.*",
+      "url": "https://www.business-class.com/promo/ski-season-business-class-sale?utm_source=buffer&utm_medium=social&utm_campaign=ski_season",
+      "image": "assets/promos/ski-season-business-class-sale.jpg"
+    },
+    {
+      "id": "winter-sun-business-class-sale",
+      "added": "2026-10-08",
+      "title": "winter sun business class fares",
+      "text": "Escaping winter just got a lot more tempting. ☀️✈️ For a limited time, enjoy special Business Class fares from $2,799 round-trip, with savings of up to 60% on select routes to sun-soaked destinations including Dubai, the Maldives, Bali, Thailand, and beyond. 🌴 Book early for travel from December through February and enjoy premium comfort, exclusive fares, and a dedicated travel advisor from quote to booking.",
+      "url": "https://www.business-class.com/promo/winter-sun-business-class-sale?utm_source=buffer&utm_medium=social&utm_campaign=winter_sun",
+      "image": "assets/promos/winter-sun-business-class-sale.jpg"
+    },
+    {
+      "id": "christmas-europe-business-class",
+      "added": "2026-10-01",
+      "title": "Christmas in Europe special business class fares",
+      "text": "Christmas in Europe hits differently when you arrive rested. ✨🎄 \nThink Strasbourg, Munich, Nuremberg, and more, with up to 60% off select Business Class routes. Booking early means more choice for those peak December and January dates, with more airlines, better routing options and a better chance of getting the itinerary you actually want. Glowing streets, festive markets and a lie-flat seat on the way there? That sounds like Christmas travel done properly. ✈️ Book early while the best options are still available.",
+      "url": "https://www.business-class.com/promo/christmas-europe-business-class?utm_source=buffer&utm_medium=social&utm_campaign=christmas_europe",
+      "image": "assets/promos/christmas-europe-business-class.jpg"
+    },
+    {
+      "id": "air-new-zealand-business-class",
+      "added": "2026-09-23",
+      "title": "Business-Class.com partners directly with Air New Zealand",
+      "text": "We’re flying closer to New Zealand. 🇳🇿✈️\n\nBusiness-Class.com is now an official direct partner of Air New Zealand, giving our travelers access to exclusive Business Class partner fares to New Zealand, Australia and destinations across the South Pacific.\n\nThat means more than just a great fare. Travelers can book with dedicated advisor support, round-trip all-inclusive pricing and access to premium options available through our direct partnership.\n\nYour South Pacific journey now starts with a little more inside access.",
+      "url": "https://www.business-class.com/promo/air-new-zealand-business-class?utm_source=linkinbio&utm_medium=social",
+      "image": "assets/promos/air-new-zealand-business-class.jpg"
+    },
+    {
+      "id": "non-stop-september-sale",
+      "added": "2026-09-22",
+      "title": "Round-trip, non-stop Business Class fares to Europe, Asia, Africa, the Middle East, and beyond",
+      "text": "Skip the layover. Keep the comfort. ✈️ Check out our special selection of round-trip, non-stop Business Class fares to Europe, Asia, Africa, the Middle East, and beyond, starting from $2,159* with savings of up to 60% on select routes. Fly direct with leading airlines, enjoy lie-flat comfort on eligible flights, and get dedicated support from a travel advisor from quote to booking. Less time connecting. More time where you’re going.",
+      "url": "https://www.business-class.com/promo/non-stop-september-sale?utm_source=linkinbio&utm_medium=social&utm_campaign=nonstops_september",
+      "image": "assets/promos/non-stop-september-sale.jpg"
+    },
+    {
+      "id": "business-class-asia-deals",
+      "added": "2026-09-17",
+      "title": "BUSINESS CLASS TO ASIA",
+      "text": "The journey to Asia is long. It doesn’t have to feel that way. ✈️🌏 Explore a handpicked selection of round-trip Business Class fares to Tokyo, Seoul, Shanghai, Hong Kong, Bangkok, Bali, and beyond, starting from $2,959*, with savings of up to 60% on select routes. Enjoy more space, premium service, and support from a dedicated travel advisor from quote to booking. More of Asia. Premium comfort. Limited availability.",
+      "url": "https://www.business-class.com/promo/business-class-asia-deals?utm_source=linkinbio&utm_medium=social&utm_campaign=asia_sale",
+      "image": "assets/promos/business-class-asia-deals.jpg"
+    },
+    {
+      "id": "one-way-sale-september",
+      "added": "2026-09-15",
+      "title": "One-way Business Class Septemebr",
+      "text": "Some trips deserve more than a fixed return date. ✈️🌍 Explore a special selection of one-way Business Class fares from the U.S., starting from just $925*, with savings of up to 60% on select routes. Fly to London, Paris, Rome, Tokyo, and destinations far beyond, with more space in the air and more freedom on the ground. Your dedicated travel advisor will help you find the right fare and itinerary.\nOne ticket. Your direction. Premium comfort. Limited availability.",
+      "url": "https://www.business-class.com/promo/one-way-sale-september?utm_source=linkinbio&utm_medium=social&utm_campaign=one_way_september",
+      "image": "assets/promos/one-way-sale-september.jpg"
+    },
+    {
+      "id": "delta-air-lines-september-sale",
+      "added": "2026-09-08",
+      "title": "Delta Airlines Promo",
+      "text": "Some journeys deserve more than a better seat. ✈️ Explore a special selection of round-trip Delta Business Class fares worldwide, starting from $2,769*, with savings of up to 60% on select routes. Enjoy 180° lie-flat Delta One® seats on eligible flights, premium dining, Sky Priority® services, and support from a dedicated travel advisor. Global routes. Premium comfort. Limited time.",
+      "url": "https://www.business-class.com/promo/delta-air-lines-september-sale?utm_source=linkinbio&utm_medium=social&utm_campaign=delta-september",
+      "image": "assets/promos/delta-air-lines-september-sale.jpg"
+    },
+    {
+      "id": "no-jet-lag-business-class",
+      "added": "2026-08-25",
+      "title": "Long-haul Business Class flight deals from $1,679 round-trip",
+      "text": "The longer the flight, the more your seat matters. ✈️ Long-haul Business Class fares start from $1,679* round-trip with the No-Jet-Lag Collection. Fly to Singapore, Tokyo, Dubai, Bali, Sydney & beyond, with lie-flat seats and more space to rest, dine, and recharge. Save up to 60% on select routes.",
+      "url": "https://www.business-class.com/promo/no-jet-lag-business-class?utm_source=linkinbio&utm_medium=social&utm_campaign=no_jetlag_aug&utm_content=aug25",
+      "image": "assets/promos/no-jet-lag-business-class.jpg"
+    },
+    {
+      "id": "united-airlines-business-class-august",
+      "added": "2026-08-20",
+      "title": "United Airlines aircraft flying over mountains promoting Business Class special fares",
+      "text": "United Airlines Business Class special fares are here. ✈️ Round-trip fares start from $845*, with exclusive prices to Cancún, Honolulu, Tokyo, Rome, and destinations across Europe, Asia, Australia, the Caribbean & beyond. 🌎 Save up to 60% on select routes while availability lasts.",
+      "url": "https://www.business-class.com/promo/united-airlines-business-class-august?utm_source=linkinbio&utm_medium=social&utm_campaign=united_airlines_aug&utm_content=aug20",
+      "image": "assets/promos/united-airlines-business-class-august.jpg"
+    }
+  ]
+}
