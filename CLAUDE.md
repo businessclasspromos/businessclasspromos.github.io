@@ -9,6 +9,7 @@ https://businessclasspromos.github.io/
 - Promo images live in `assets/promos/<id>.jpg`, 1200px wide, 16:9 (1200x675), JPEG quality ~84, ideally under 250 KB.
 - Pushing to `main` publishes the page automatically (GitHub Pages, deploy from branch).
 - Each promo shows a "New" badge for 7 days after its `added` date (worked out in the visitor's browser), so `added` must be the real publish date.
+- The "See fares" button colour is picked automatically from the promo image. If it doesn't suit the banner (e.g. it misses the airline's brand colour), set `"button_color": "#rrggbb"` and `"button_text_color": "#ffffff"` on that promo. Check the colour after every new promo.
 
 ## Adding a promo
 Add an entry at the TOP of `promos[]` in `promos.json`:

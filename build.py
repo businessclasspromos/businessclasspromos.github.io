@@ -16,15 +16,61 @@ ICONS = {
 
 LINK_ATTRS = 'target="_blank" rel="noopener"'
 
+def accent_for(image_path):
+    """Pick a vivid colour from the promo image for its button, plus readable text colour."""
+    from PIL import Image
+    import colorsys
+    im = Image.open(os.path.join(ROOT, image_path)).convert("RGB")
+    im.thumbnail((120, 68))
+    q = im.quantize(colors=16, method=Image.Quantize.MEDIANCUT)
+    pal = q.getpalette()
+    best, best_score = None, -1
+    for count, idx in q.getcolors():
+        if count < 15:  # ignore specks
+            continue
+        r, g, b = pal[idx * 3: idx * 3 + 3]
+        h, l, s = colorsys.rgb_to_hls(r / 255, g / 255, b / 255)
+        if l < 0.10 or l > 0.85 or s < 0.18:
+            continue
+        score = (s ** 2) * (1 - abs(l - 0.45)) * (count ** 0.3)
+        if score > best_score:
+            best, best_score = (r, g, b), score
+    if best is None:  # greyscale banner: use its darkest strong tone
+        best = min((pal[i * 3: i * 3 + 3] for c, i in q.getcolors() if c >= 15), key=lambda c: sum(c))
+        best = tuple(best)
+    def lum(c):
+        def ch(v):
+            v /= 255
+            return v / 12.92 if v <= 0.03928 else ((v + 0.055) / 1.055) ** 2.4
+        return 0.2126 * ch(c[0]) + 0.7152 * ch(c[1]) + 0.0722 * ch(c[2])
+    def contrast(a, b):
+        la, lb = sorted([lum(a), lum(b)], reverse=True)
+        return (la + 0.05) / (lb + 0.05)
+    bg = best
+    for _ in range(25):
+        readable = max(contrast(bg, (255, 255, 255)), contrast(bg, (35, 35, 35))) >= 4.5
+        stands_out = contrast(bg, (245, 245, 245)) >= 3  # visible against the grey card
+        if readable and stands_out:
+            break
+        bg = tuple(int(v * 0.9) for v in bg)  # darken until text is readable
+    text = "#ffffff" if contrast(bg, (255, 255, 255)) >= contrast(bg, (35, 35, 35)) else "#232323"
+    return "#%02x%02x%02x" % bg, text
+
+
 cards = []
 for i, p in enumerate(site["promos"]):
     lazy = "" if i < 2 else ' loading="lazy"'
+    btn_bg, btn_fg = p.get("button_color") or accent_for(p["image"])[0], None
+    if p.get("button_color"):
+        btn_fg = p.get("button_text_color", "#ffffff")
+    else:
+        btn_bg, btn_fg = accent_for(p["image"])
     cards.append(f"""      <a class="promo" href="{e(p['url'])}" data-added="{e(p['added'])}" {LINK_ATTRS}>
         <img src="{e(p['image'])}" alt="{e(p['title'])}" width="1200" height="675"{lazy}>
         <div class="body">
           <span class="badge">New</span>
           <p>{e(p['text'])}</p>
-          <span class="more">See fares &rarr;</span>
+          <span class="more" style="background:{btn_bg};color:{btn_fg}">See fares &rarr;</span>
         </div>
       </a>""")
 
@@ -85,7 +131,7 @@ page = f"""<!DOCTYPE html>
     .promo p {{ margin: 0; color: #3d3d3d; font-size: 16px; line-height: 1.5; }}
     .more {{ display: inline-block; margin-top: 12px; padding: 8px 18px; border-radius: 999px; background: #e6b333;
              color: #232323; font-size: 14px; font-weight: 700; }}
-    .promo:hover .more {{ background: #d9a51f; }}
+    .promo:hover .more {{ filter: brightness(.92); }}
     .badge {{ display: none; margin-bottom: 10px; padding: 3px 10px; border-radius: 999px; background: #232323; color: #fff;
               font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }}
     .promo.is-new .badge {{ display: inline-block; }}

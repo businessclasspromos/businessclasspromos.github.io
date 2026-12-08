@@ -28,7 +28,9 @@
       "title": "Qatar Airways Business Class Exclusive Price Drop, from $3,089* round-trip",
       "text": "✈️ Fly Qatar Airways Business Class round-trip from $3,089* and save up to 60% on select routes, from Mumbai and Cairo to Singapore and the Maldives. Your dedicated travel advisor takes care of the details, so all you have to do is pick a destination. 🌏",
       "url": "https://www.business-class.com/promo/qatar-airways-business-class-sale-december?utm_source=linkinbio&utm_medium=social&utm_campaign=qatar_dec",
-      "image": "assets/promos/qatar-airways-business-class-sale-december.jpg"
+      "image": "assets/promos/qatar-airways-business-class-sale-december.jpg",
+      "button_color": "#8a1538",
+      "button_text_color": "#ffffff"
     },
     {
       "id": "black-friday-2026",
@@ -44,7 +46,9 @@
       "title": "American Airlines Business Class to Europe from $2,409* round-trip",
       "text": "✈️ Fly American Airlines Business Class to Europe from $2,409* round-trip and save up to 60% on select routes, including Madrid, London and Paris. 🌍 A dedicated travel advisor takes care of the details, before and after you book.",
       "url": "https://www.business-class.com/promo/american-airlines-business-class-europe-sale?utm_source=buffer&utm_medium=social&utm_campaign=aa_europe",
-      "image": "assets/promos/american-airlines-business-class-europe-sale.jpg"
+      "image": "assets/promos/american-airlines-business-class-europe-sale.jpg",
+      "button_color": "#0a5fa8",
+      "button_text_color": "#ffffff"
     },
     {
       "id": "tt2026-business-class-oneworld-sale",
