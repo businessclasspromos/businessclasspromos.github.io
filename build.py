@@ -132,8 +132,8 @@ page = f"""<!DOCTYPE html>
     .more {{ display: inline-block; margin-top: 12px; padding: 8px 18px; border-radius: 999px; background: #e6b333;
              color: #232323; font-size: 14px; font-weight: 700; }}
     .promo:hover .more {{ filter: brightness(.92); }}
-    .badge {{ display: none; margin-bottom: 10px; padding: 3px 10px; border-radius: 999px; background: #232323; color: #fff;
-              font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }}
+    .badge {{ display: none; margin-bottom: 10px; padding: 2px 8px; border: 1.5px solid #1a7f37; border-radius: 4px;
+              background: transparent; color: #1a7f37; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }}
     .promo.is-new .badge {{ display: inline-block; }}
     .social {{ display: flex; justify-content: center; flex-wrap: wrap; margin-top: 12px; }}
     .social a {{ color: #232323; padding: 6px 12px; }}
