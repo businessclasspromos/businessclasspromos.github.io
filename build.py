@@ -19,13 +19,17 @@ LINK_ATTRS = 'target="_blank" rel="noopener"'
 cards = []
 for i, p in enumerate(site["promos"]):
     lazy = "" if i < 2 else ' loading="lazy"'
-    cards.append(f"""      <a class="promo" href="{e(p['url'])}" {LINK_ATTRS}>
+    cards.append(f"""      <a class="promo" href="{e(p['url'])}" data-added="{e(p['added'])}" {LINK_ATTRS}>
         <img src="{e(p['image'])}" alt="{e(p['title'])}" width="1200" height="675"{lazy}>
-        <p>{e(p['text'])}</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>{e(p['text'])}</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>""")
 
 social = "\n".join(
-    f'      <a href="{e(s["url"])}" {LINK_ATTRS} aria-label="{e(s["name"])}">'
+    f'            <a href="{e(s["url"])}" {LINK_ATTRS} aria-label="{e(s["name"])}">'
     f'<svg viewBox="0 0 16 16" aria-hidden="true">{ICONS.get(s["name"], "")}</svg></a>'
     for s in site["social"]
 )
@@ -75,12 +79,19 @@ page = f"""<!DOCTYPE html>
     h2 {{ color: #232323; margin: 0; font-size: 16px; line-height: 24px; font-weight: 400; }}
     .cta {{ display: flex; align-items: center; justify-content: center; box-sizing: border-box; padding: 24px;
             background: #e6b333; color: #fff; border-radius: 8px; text-decoration: none; font-size: 16px; line-height: 24px; }}
-    .promo {{ display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; text-decoration: none; }}
+    .promo {{ position: relative; display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; text-decoration: none; }}
     .promo img {{ width: 100%; height: auto; display: block; }}
-    .promo p {{ margin: 0; padding: 16px; background: #f5f5f5; color: #3d3d3d; font-size: 16px; line-height: 1.5; text-align: center; }}
-    .social {{ display: flex; justify-content: center; flex-wrap: wrap; }}
-    .social a {{ color: #000; padding: 8px 15px; }}
-    .social svg {{ width: 32px; height: 32px; fill: currentColor; }}
+    .promo .body {{ padding: 16px; background: #f5f5f5; text-align: center; }}
+    .promo p {{ margin: 0; color: #3d3d3d; font-size: 16px; line-height: 1.5; }}
+    .more {{ display: inline-block; margin-top: 12px; padding: 8px 18px; border-radius: 999px; background: #e6b333;
+             color: #232323; font-size: 14px; font-weight: 700; }}
+    .promo:hover .more {{ background: #d9a51f; }}
+    .badge {{ display: none; margin-bottom: 10px; padding: 3px 10px; border-radius: 999px; background: #232323; color: #fff;
+              font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }}
+    .promo.is-new .badge {{ display: inline-block; }}
+    .social {{ display: flex; justify-content: center; flex-wrap: wrap; margin-top: 12px; }}
+    .social a {{ color: #232323; padding: 6px 12px; }}
+    .social svg {{ width: 26px; height: 26px; fill: currentColor; }}
   </style>
 </head>
 <body>
@@ -92,15 +103,22 @@ page = f"""<!DOCTYPE html>
           <img class="logo" src="assets/logo.jpg" alt="Business-Class.com logo" width="100" height="100">
           <h1>{title}</h1>
           <h2>{tagline}</h2>
+          <nav class="social">
+{social}
+          </nav>
         </div>
       </header>
       <a class="cta" href="{e(site['cta']['url'])}" {LINK_ATTRS}>{e(site['cta']['label'])}</a>
 {chr(10).join(cards)}
-      <nav class="social">
-{social}
-      </nav>
     </main>
   </div>
+  <script>
+    // "New" badge on promos added in the last 7 days (checked in the visitor's browser, so it expires on its own)
+    document.querySelectorAll(".promo[data-added]").forEach(function (el) {{
+      var added = new Date(el.dataset.added + "T00:00:00");
+      if ((Date.now() - added) / 864e5 < 7) el.classList.add("is-new");
+    }});
+  </script>
 </body>
 </html>
 """

@@ -8,6 +8,7 @@ https://businessclasspromos.github.io/
 - `build.py` turns `promos.json` into `index.html`. Never edit `index.html` by hand; edit `promos.json` and run `python3 build.py`.
 - Promo images live in `assets/promos/<id>.jpg`, 1200px wide, 16:9 (1200x675), JPEG quality ~84, ideally under 250 KB.
 - Pushing to `main` publishes the page automatically (GitHub Pages, deploy from branch).
+- Each promo shows a "New" badge for 7 days after its `added` date (worked out in the visitor's browser), so `added` must be the real publish date.
 
 ## Adding a promo
 Add an entry at the TOP of `promos[]` in `promos.json`:

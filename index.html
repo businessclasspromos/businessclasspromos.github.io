@@ -39,12 +39,19 @@
     h2 { color: #232323; margin: 0; font-size: 16px; line-height: 24px; font-weight: 400; }
     .cta { display: flex; align-items: center; justify-content: center; box-sizing: border-box; padding: 24px;
             background: #e6b333; color: #fff; border-radius: 8px; text-decoration: none; font-size: 16px; line-height: 24px; }
-    .promo { display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; text-decoration: none; }
+    .promo { position: relative; display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; text-decoration: none; }
     .promo img { width: 100%; height: auto; display: block; }
-    .promo p { margin: 0; padding: 16px; background: #f5f5f5; color: #3d3d3d; font-size: 16px; line-height: 1.5; text-align: center; }
-    .social { display: flex; justify-content: center; flex-wrap: wrap; }
-    .social a { color: #000; padding: 8px 15px; }
-    .social svg { width: 32px; height: 32px; fill: currentColor; }
+    .promo .body { padding: 16px; background: #f5f5f5; text-align: center; }
+    .promo p { margin: 0; color: #3d3d3d; font-size: 16px; line-height: 1.5; }
+    .more { display: inline-block; margin-top: 12px; padding: 8px 18px; border-radius: 999px; background: #e6b333;
+             color: #232323; font-size: 14px; font-weight: 700; }
+    .promo:hover .more { background: #d9a51f; }
+    .badge { display: none; margin-bottom: 10px; padding: 3px 10px; border-radius: 999px; background: #232323; color: #fff;
+              font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .promo.is-new .badge { display: inline-block; }
+    .social { display: flex; justify-content: center; flex-wrap: wrap; margin-top: 12px; }
+    .social a { color: #232323; padding: 6px 12px; }
+    .social svg { width: 26px; height: 26px; fill: currentColor; }
   </style>
 </head>
 <body>
@@ -56,115 +63,214 @@
           <img class="logo" src="assets/logo.jpg" alt="Business-Class.com logo" width="100" height="100">
           <h1>Business-Class.com Promos</h1>
           <h2>We&#x27;re on a mission to make business class travel accessible to all. ✈️ The lowest prices: save up to 60%* OFF on flights to any destination!</h2>
+          <nav class="social">
+            <a href="https://x.com/businessclasson" target="_blank" rel="noopener" aria-label="Twitter"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9.332 6.928L14.544 1h-1.235L8.783 6.147 5.17 1H1l5.466 7.784L1 15h1.235l4.78-5.436L10.83 15H15L9.332 6.928zM7.64 8.852l-.554-.775L2.68 1.91h1.897l3.556 4.977.554.775 4.622 6.47h-1.897L7.64 8.852z"/></svg></a>
+            <a href="https://www.facebook.com/onbusinessclass" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M16 8.049C16 3.604 12.418 0 8 0S0 3.604 0 8.049C0 12.066 2.925 15.396 6.75 16v-5.624H4.719V8.049H6.75V6.276c0-2.018 1.194-3.132 3.022-3.132.875 0 1.79.157 1.79.157v1.981h-1.008c-.994 0-1.304.62-1.304 1.257v1.51h2.219l-.355 2.327H9.25V16c3.825-.604 6.75-3.934 6.75-7.951z"/></svg></a>
+            <a href="https://www.threads.com/@onbusinessclass" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7.668.304a8.87 8.87 0 00-1.324.16c-1.687.347-2.997 1.237-3.87 2.63-.065.103-.12.196-.204.347a9.517 9.517 0 00-.242.494 8.666 8.666 0 00-.569 1.853 12.46 12.46 0 00-.044 4.275c.203 1.203.579 2.212 1.137 3.06a5.637 5.637 0 002.75 2.209c.71.27 1.49.42 2.39.46.324.015.67.008 1.05-.02 1.636-.12 2.867-.65 3.893-1.675.592-.592.986-1.267 1.177-2.023.058-.228.094-.442.116-.694.012-.147.012-.51 0-.655-.075-.848-.348-1.538-.85-2.143a4.817 4.817 0 00-.475-.476 4.76 4.76 0 00-1.088-.676l-.09-.04-.008-.125c-.066-.86-.295-1.566-.693-2.124-.543-.761-1.4-1.184-2.491-1.226-.872-.035-1.638.183-2.257.64a3.134 3.134 0 00-.364.32 3.01 3.01 0 00-.365.441l-.034.05.188.129.535.367.368.25.02.014.068-.09c.372-.497.944-.757 1.663-.757.527 0 .958.12 1.275.358.344.258.568.661.684 1.232.011.054.02.104.02.11 0 .006-.015.006-.062-.002a8.818 8.818 0 00-1.989-.07c-.72.06-1.343.264-1.845.604-.249.168-.482.39-.65.621-.23.319-.367.669-.426 1.087-.02.144-.02.503.001.65.097.707.447 1.28 1.036 1.695.568.4 1.362.604 2.147.554 1.23-.079 2.12-.637 2.656-1.667a4.830 4.830 0 00.45-1.470.616.616 0 01.014-.083c.004-.007.03.006.09.045.178.116.315.226.46.372.394.395.605.857.67 1.463a3.43 3.43 0 01-.004.57c-.08.677-.375 1.264-.894 1.78-.715.711-1.562 1.106-2.667 1.243a7.504 7.504 0 01-2.462-.093c-1.946-.423-3.181-1.707-3.7-3.843-.278-1.145-.342-2.525-.177-3.808.234-1.814.91-3.162 1.994-3.975.7-.525 1.558-.837 2.597-.946a7.4 7.4 0 011.917.052c1.409.227 2.495.868 3.236 1.91.341.478.626 1.085.818 1.737a.606.606 0 00.047.132c.01 0 1.283-.34 1.29-.344.011-.007-.112-.41-.194-.637-.619-1.712-1.723-2.954-3.235-3.639C10.395.575 9.553.378 8.548.312a13.35 13.35 0 00-.88-.008zM9.243 8.27c.266.023.54.061.742.102l.08.016c.006 0-.005.13-.023.274-.066.518-.196.945-.386 1.265-.315.53-.797.791-1.518.826-.56.027-1.071-.123-1.394-.409a1.048 1.048 0 01-.058-1.526c.125-.132.25-.22.437-.31.29-.14.657-.222 1.11-.25.187-.01.835-.004 1.01.012z"/></svg></a>
+          </nav>
         </div>
       </header>
       <a class="cta" href="https://www.business-class.com/?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=bio&amp;utm_content=june10" target="_blank" rel="noopener">Find your next Business Class flight</a>
-      <a class="promo" href="https://www.business-class.com/promo/qatar-airways-business-class-sale-december?utm_source=linkinbio&amp;utm_medium=social&amp;utm_campaign=qatar_dec" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/qatar-airways-business-class-sale-december?utm_source=linkinbio&amp;utm_medium=social&amp;utm_campaign=qatar_dec" data-added="2026-12-08" target="_blank" rel="noopener">
         <img src="assets/promos/qatar-airways-business-class-sale-december.jpg" alt="Qatar Airways Business Class Exclusive Price Drop, from $3,089* round-trip" width="1200" height="675">
-        <p>✈️ Fly Qatar Airways Business Class round-trip from $3,089* and save up to 60% on select routes, from Mumbai and Cairo to Singapore and the Maldives. Your dedicated travel advisor takes care of the details, so all you have to do is pick a destination. 🌏</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>✈️ Fly Qatar Airways Business Class round-trip from $3,089* and save up to 60% on select routes, from Mumbai and Cairo to Singapore and the Maldives. Your dedicated travel advisor takes care of the details, so all you have to do is pick a destination. 🌏</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/black-friday-2026?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=black_friday_26" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/black-friday-2026?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=black_friday_26" data-added="2026-12-04" target="_blank" rel="noopener">
         <img src="assets/promos/black-friday-2026.jpg" alt="Black Friday Business Class Extended, up to 70% off" width="1200" height="675">
-        <p>🖤✈️ Black Friday is extended! Save up to 70% on round-trip Business Class, with Dubai from $2,745* and London from $2,765*. Limited-time fares, plus a dedicated travel advisor to help you book the right flight.</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>🖤✈️ Black Friday is extended! Save up to 70% on round-trip Business Class, with Dubai from $2,745* and London from $2,765*. Limited-time fares, plus a dedicated travel advisor to help you book the right flight.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/american-airlines-business-class-europe-sale?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=aa_europe" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/american-airlines-business-class-europe-sale?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=aa_europe" data-added="2026-12-03" target="_blank" rel="noopener">
         <img src="assets/promos/american-airlines-business-class-europe-sale.jpg" alt="American Airlines Business Class to Europe from $2,409* round-trip" width="1200" height="675" loading="lazy">
-        <p>✈️ Fly American Airlines Business Class to Europe from $2,409* round-trip and save up to 60% on select routes, including Madrid, London and Paris. 🌍 A dedicated travel advisor takes care of the details, before and after you book.</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>✈️ Fly American Airlines Business Class to Europe from $2,409* round-trip and save up to 60% on select routes, including Madrid, London and Paris. 🌍 A dedicated travel advisor takes care of the details, before and after you book.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/tt2026-business-class-oneworld-sale?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=travel_tuesday_26" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/tt2026-business-class-oneworld-sale?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=travel_tuesday_26" data-added="2026-12-01" target="_blank" rel="noopener">
         <img src="assets/promos/tt2026-business-class-oneworld-sale.jpg" alt="Business Class across the oneworld® alliance, with fares from $2,405" width="1200" height="675" loading="lazy">
-        <p>🌍✈️ Travel Tuesday is here: save up to 60% on round-trip Business Class across the oneworld® alliance, with fares from $2,405*. Fly American Airlines, Qatar Airways, Cathay Pacific and more, with a dedicated travel advisor guiding your 2027 plans.</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>🌍✈️ Travel Tuesday is here: save up to 60% on round-trip Business Class across the oneworld® alliance, with fares from $2,405*. Fly American Airlines, Qatar Airways, Cathay Pacific and more, with a dedicated travel advisor guiding your 2027 plans.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/black-friday-2026?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=black_friday_26" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/black-friday-2026?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=black_friday_26" data-added="2026-11-23" target="_blank" rel="noopener">
         <img src="assets/promos/black-friday-2026-2026-11-23.jpg" alt="Black friday business class fares up to 70% off" width="1200" height="675" loading="lazy">
-        <p>🛫 Black Friday got priority boarding: save up to 70% on select round-trip Business Class fares to Europe, Asia, Africa, Oceania and beyond, November 23–30. Why wait for Friday? Our dedicated travel advisors will help you find the right flight.</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>🛫 Black Friday got priority boarding: save up to 70% on select round-trip Business Class fares to Europe, Asia, Africa, Oceania and beyond, November 23–30. Why wait for Friday? Our dedicated travel advisors will help you find the right flight.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/no-off-season-business-class-sale?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=no_off_season" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/no-off-season-business-class-sale?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=no_off_season" data-added="2026-11-19" target="_blank" rel="noopener">
         <img src="assets/promos/no-off-season-business-class-sale.jpg" alt="Business Class fares for every season" width="1200" height="675" loading="lazy">
-        <p>🌍✈️ There&#x27;s no off-season in Business Class: save up to 60% on round-trip fares from $2,489*, from winter in the Maldives to spring in Tokyo. Pick your season and let a dedicated travel advisor handle the rest.</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>🌍✈️ There&#x27;s no off-season in Business Class: save up to 60% on round-trip fares from $2,489*, from winter in the Maldives to spring in Tokyo. Pick your season and let a dedicated travel advisor handle the rest.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/one-way-sale-november?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=one_way_nov" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/one-way-sale-november?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=one_way_nov" data-added="2026-11-17" target="_blank" rel="noopener">
         <img src="assets/promos/one-way-sale-november.jpg" alt="One way Business Class fares" width="1200" height="675" loading="lazy">
-        <p>✈️ One way, way less: Business Class fares from $1,329* with up to 60% off select routes from the U.S. Fly to London, Tokyo and beyond with American Airlines, Delta, Lufthansa &amp; more, with a dedicated travel advisor handling every detail.</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>✈️ One way, way less: Business Class fares from $1,329* with up to 60% off select routes from the U.S. Fly to London, Tokyo and beyond with American Airlines, Delta, Lufthansa &amp; more, with a dedicated travel advisor handling every detail.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/non-stop-november-sale?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=nonstops_nov" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/non-stop-november-sale?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=nonstops_nov" data-added="2026-11-12" target="_blank" rel="noopener">
         <img src="assets/promos/non-stop-november-sale.jpg" alt="Non-stop business class flights" width="1200" height="675" loading="lazy">
-        <p>⚡✈️ Fly non-stop in Business Class from major U.S. airports with round-trip fares from $1,275* and savings of up to 60% on select routes. Paris, London, Tokyo and more with no connections, plus a dedicated travel advisor handling every detail.</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>⚡✈️ Fly non-stop in Business Class from major U.S. airports with round-trip fares from $1,275* and savings of up to 60% on select routes. Paris, London, Tokyo and more with no connections, plus a dedicated travel advisor handling every detail.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/star-alliance-clearance?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=star_alliance_nov" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/star-alliance-clearance?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=star_alliance_nov" data-added="2026-11-10" target="_blank" rel="noopener">
         <img src="assets/promos/star-alliance-clearance.jpg" alt="Star Alliance Business Class clearance" width="1200" height="675" loading="lazy">
-        <p>⭐✈️ Star Alliance Business Class clearance: save up to 60% on round-trip fares from $2,455* to destinations like Lisbon and Tokyo, flying Turkish Airlines, United, SWISS and more. Your dedicated travel advisor handles every detail, from quote to takeoff.</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>⭐✈️ Star Alliance Business Class clearance: save up to 60% on round-trip fares from $2,455* to destinations like Lisbon and Tokyo, flying Turkish Airlines, United, SWISS and more. Your dedicated travel advisor handles every detail, from quote to takeoff.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/premium-calendar-december?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=premium_calendar_december" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/premium-calendar-december?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=premium_calendar_december" data-added="2026-11-09" target="_blank" rel="noopener">
         <img src="assets/promos/premium-calendar-december.jpg" alt="December 2026 travel calendar" width="1200" height="675" loading="lazy">
-        <p>✈️ Your December 2026 travel calendar is here: Business Class fares from $1,249* to Champions League nights in Barcelona and London, Junkanoo in Nassau, Salzburg&#x27;s Christmas market and more. Pick your event and a dedicated travel advisor will plan the journey around it. 🎄</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>✈️ Your December 2026 travel calendar is here: Business Class fares from $1,249* to Champions League nights in Barcelona and London, Junkanoo in Nassau, Salzburg&#x27;s Christmas market and more. Pick your event and a dedicated travel advisor will plan the journey around it. 🎄</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/american-airlines-business-class-sale?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=american_airlines_nov" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/american-airlines-business-class-sale?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=american_airlines_nov" data-added="2026-11-03" target="_blank" rel="noopener">
         <img src="assets/promos/american-airlines-business-class-sale.jpg" alt="American Airlines business class promo fares" width="1200" height="675" loading="lazy">
-        <p>✈️ Save up to 60% on American Airlines Business Class, with round-trip fares from $2,355* to Madrid plus great deals to Paris, Tokyo and beyond. Enjoy Flagship® Business dining and lounge access on eligible flights, with a dedicated travel advisor handling every detail.</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>✈️ Save up to 60% on American Airlines Business Class, with round-trip fares from $2,355* to Madrid plus great deals to Paris, Tokyo and beyond. Enjoy Flagship® Business dining and lounge access on eligible flights, with a dedicated travel advisor handling every detail.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/lie-flat-business-class-sale?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=lie_flat" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/lie-flat-business-class-sale?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=lie_flat" data-added="2026-10-27" target="_blank" rel="noopener">
         <img src="assets/promos/lie-flat-business-class-sale.jpg" alt="Lie flat business class sale" width="1200" height="675" loading="lazy">
-        <p>🌙✈️ Sleep your way across the world: round-trip Business Class with fully lie-flat seats from $3,319* and savings of up to 60%. Tokyo, Singapore, Sydney and more, with a dedicated travel advisor taking care of every detail from booking to arrival.</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>🌙✈️ Sleep your way across the world: round-trip Business Class with fully lie-flat seats from $3,319* and savings of up to 60%. Tokyo, Singapore, Sydney and more, with a dedicated travel advisor taking care of every detail from booking to arrival.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/turkish-airlines-business-class?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=turkish_october" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/turkish-airlines-business-class?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=turkish_october" data-added="2026-10-20" target="_blank" rel="noopener">
         <img src="assets/promos/turkish-airlines-business-class.jpg" alt="Business-Class.com is now a direct partner of Turkish Airlines" width="1200" height="675" loading="lazy">
-        <p>🌍✈️ Business-Class.com is now a direct partner of Turkish Airlines, giving you access to exclusive Business Class fares and additional options across one of the world’s largest airline networks. From 14 U.S. gateways, Turkish Airlines flies nonstop to Istanbul and connects onward to 133 countries across six continents. You also get clearer fare details, guidance from a dedicated advisor, and 24/7 support before and after booking. Your next Turkish Airlines journey now comes with a little more inside access.</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>🌍✈️ Business-Class.com is now a direct partner of Turkish Airlines, giving you access to exclusive Business Class fares and additional options across one of the world’s largest airline networks. From 14 U.S. gateways, Turkish Airlines flies nonstop to Istanbul and connects onward to 133 countries across six continents. You also get clearer fare details, guidance from a dedicated advisor, and 24/7 support before and after booking. Your next Turkish Airlines journey now comes with a little more inside access.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/ski-season-business-class-sale?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=ski_season" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/ski-season-business-class-sale?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=ski_season" data-added="2026-10-15" target="_blank" rel="noopener">
         <img src="assets/promos/ski-season-business-class-sale.jpg" alt="Ski season Business Class fares" width="1200" height="675" loading="lazy">
-        <p>⛷️ Ski season is calling! ❄️ Fly Business Class to Europe&#x27;s top winter destinations with savings of up to 60%. 🌍✈️ From the Swiss Alps to the slopes of Italy, Austria, and France, our Early Booking Ski Season Sale brings you special round-trip Business Class fares for December through March, starting from just $1,609.*</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>⛷️ Ski season is calling! ❄️ Fly Business Class to Europe&#x27;s top winter destinations with savings of up to 60%. 🌍✈️ From the Swiss Alps to the slopes of Italy, Austria, and France, our Early Booking Ski Season Sale brings you special round-trip Business Class fares for December through March, starting from just $1,609.*</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/winter-sun-business-class-sale?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=winter_sun" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/winter-sun-business-class-sale?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=winter_sun" data-added="2026-10-08" target="_blank" rel="noopener">
         <img src="assets/promos/winter-sun-business-class-sale.jpg" alt="winter sun business class fares" width="1200" height="675" loading="lazy">
-        <p>Escaping winter just got a lot more tempting. ☀️✈️ For a limited time, enjoy special Business Class fares from $2,799 round-trip, with savings of up to 60% on select routes to sun-soaked destinations including Dubai, the Maldives, Bali, Thailand, and beyond. 🌴 Book early for travel from December through February and enjoy premium comfort, exclusive fares, and a dedicated travel advisor from quote to booking.</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>Escaping winter just got a lot more tempting. ☀️✈️ For a limited time, enjoy special Business Class fares from $2,799 round-trip, with savings of up to 60% on select routes to sun-soaked destinations including Dubai, the Maldives, Bali, Thailand, and beyond. 🌴 Book early for travel from December through February and enjoy premium comfort, exclusive fares, and a dedicated travel advisor from quote to booking.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/christmas-europe-business-class?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=christmas_europe" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/christmas-europe-business-class?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=christmas_europe" data-added="2026-10-01" target="_blank" rel="noopener">
         <img src="assets/promos/christmas-europe-business-class.jpg" alt="Christmas in Europe special business class fares" width="1200" height="675" loading="lazy">
-        <p>Christmas in Europe hits differently when you arrive rested. ✨🎄 
+        <div class="body">
+          <span class="badge">New</span>
+          <p>Christmas in Europe hits differently when you arrive rested. ✨🎄 
 Think Strasbourg, Munich, Nuremberg, and more, with up to 60% off select Business Class routes. Booking early means more choice for those peak December and January dates, with more airlines, better routing options and a better chance of getting the itinerary you actually want. Glowing streets, festive markets and a lie-flat seat on the way there? That sounds like Christmas travel done properly. ✈️ Book early while the best options are still available.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/air-new-zealand-business-class?utm_source=linkinbio&amp;utm_medium=social" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/air-new-zealand-business-class?utm_source=linkinbio&amp;utm_medium=social" data-added="2026-09-23" target="_blank" rel="noopener">
         <img src="assets/promos/air-new-zealand-business-class.jpg" alt="Business-Class.com partners directly with Air New Zealand" width="1200" height="675" loading="lazy">
-        <p>We’re flying closer to New Zealand. 🇳🇿✈️
+        <div class="body">
+          <span class="badge">New</span>
+          <p>We’re flying closer to New Zealand. 🇳🇿✈️
 
 Business-Class.com is now an official direct partner of Air New Zealand, giving our travelers access to exclusive Business Class partner fares to New Zealand, Australia and destinations across the South Pacific.
 
 That means more than just a great fare. Travelers can book with dedicated advisor support, round-trip all-inclusive pricing and access to premium options available through our direct partnership.
 
 Your South Pacific journey now starts with a little more inside access.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/non-stop-september-sale?utm_source=linkinbio&amp;utm_medium=social&amp;utm_campaign=nonstops_september" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/non-stop-september-sale?utm_source=linkinbio&amp;utm_medium=social&amp;utm_campaign=nonstops_september" data-added="2026-09-22" target="_blank" rel="noopener">
         <img src="assets/promos/non-stop-september-sale.jpg" alt="Round-trip, non-stop Business Class fares to Europe, Asia, Africa, the Middle East, and beyond" width="1200" height="675" loading="lazy">
-        <p>Skip the layover. Keep the comfort. ✈️ Check out our special selection of round-trip, non-stop Business Class fares to Europe, Asia, Africa, the Middle East, and beyond, starting from $2,159* with savings of up to 60% on select routes. Fly direct with leading airlines, enjoy lie-flat comfort on eligible flights, and get dedicated support from a travel advisor from quote to booking. Less time connecting. More time where you’re going.</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>Skip the layover. Keep the comfort. ✈️ Check out our special selection of round-trip, non-stop Business Class fares to Europe, Asia, Africa, the Middle East, and beyond, starting from $2,159* with savings of up to 60% on select routes. Fly direct with leading airlines, enjoy lie-flat comfort on eligible flights, and get dedicated support from a travel advisor from quote to booking. Less time connecting. More time where you’re going.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/business-class-asia-deals?utm_source=linkinbio&amp;utm_medium=social&amp;utm_campaign=asia_sale" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/business-class-asia-deals?utm_source=linkinbio&amp;utm_medium=social&amp;utm_campaign=asia_sale" data-added="2026-09-17" target="_blank" rel="noopener">
         <img src="assets/promos/business-class-asia-deals.jpg" alt="BUSINESS CLASS TO ASIA" width="1200" height="675" loading="lazy">
-        <p>The journey to Asia is long. It doesn’t have to feel that way. ✈️🌏 Explore a handpicked selection of round-trip Business Class fares to Tokyo, Seoul, Shanghai, Hong Kong, Bangkok, Bali, and beyond, starting from $2,959*, with savings of up to 60% on select routes. Enjoy more space, premium service, and support from a dedicated travel advisor from quote to booking. More of Asia. Premium comfort. Limited availability.</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>The journey to Asia is long. It doesn’t have to feel that way. ✈️🌏 Explore a handpicked selection of round-trip Business Class fares to Tokyo, Seoul, Shanghai, Hong Kong, Bangkok, Bali, and beyond, starting from $2,959*, with savings of up to 60% on select routes. Enjoy more space, premium service, and support from a dedicated travel advisor from quote to booking. More of Asia. Premium comfort. Limited availability.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/one-way-sale-september?utm_source=linkinbio&amp;utm_medium=social&amp;utm_campaign=one_way_september" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/one-way-sale-september?utm_source=linkinbio&amp;utm_medium=social&amp;utm_campaign=one_way_september" data-added="2026-09-15" target="_blank" rel="noopener">
         <img src="assets/promos/one-way-sale-september.jpg" alt="One-way Business Class Septemebr" width="1200" height="675" loading="lazy">
-        <p>Some trips deserve more than a fixed return date. ✈️🌍 Explore a special selection of one-way Business Class fares from the U.S., starting from just $925*, with savings of up to 60% on select routes. Fly to London, Paris, Rome, Tokyo, and destinations far beyond, with more space in the air and more freedom on the ground. Your dedicated travel advisor will help you find the right fare and itinerary.
+        <div class="body">
+          <span class="badge">New</span>
+          <p>Some trips deserve more than a fixed return date. ✈️🌍 Explore a special selection of one-way Business Class fares from the U.S., starting from just $925*, with savings of up to 60% on select routes. Fly to London, Paris, Rome, Tokyo, and destinations far beyond, with more space in the air and more freedom on the ground. Your dedicated travel advisor will help you find the right fare and itinerary.
 One ticket. Your direction. Premium comfort. Limited availability.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/delta-air-lines-september-sale?utm_source=linkinbio&amp;utm_medium=social&amp;utm_campaign=delta-september" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/delta-air-lines-september-sale?utm_source=linkinbio&amp;utm_medium=social&amp;utm_campaign=delta-september" data-added="2026-09-08" target="_blank" rel="noopener">
         <img src="assets/promos/delta-air-lines-september-sale.jpg" alt="Delta Airlines Promo" width="1200" height="675" loading="lazy">
-        <p>Some journeys deserve more than a better seat. ✈️ Explore a special selection of round-trip Delta Business Class fares worldwide, starting from $2,769*, with savings of up to 60% on select routes. Enjoy 180° lie-flat Delta One® seats on eligible flights, premium dining, Sky Priority® services, and support from a dedicated travel advisor. Global routes. Premium comfort. Limited time.</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>Some journeys deserve more than a better seat. ✈️ Explore a special selection of round-trip Delta Business Class fares worldwide, starting from $2,769*, with savings of up to 60% on select routes. Enjoy 180° lie-flat Delta One® seats on eligible flights, premium dining, Sky Priority® services, and support from a dedicated travel advisor. Global routes. Premium comfort. Limited time.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/no-jet-lag-business-class?utm_source=linkinbio&amp;utm_medium=social&amp;utm_campaign=no_jetlag_aug&amp;utm_content=aug25" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/no-jet-lag-business-class?utm_source=linkinbio&amp;utm_medium=social&amp;utm_campaign=no_jetlag_aug&amp;utm_content=aug25" data-added="2026-08-25" target="_blank" rel="noopener">
         <img src="assets/promos/no-jet-lag-business-class.jpg" alt="Long-haul Business Class flight deals from $1,679 round-trip" width="1200" height="675" loading="lazy">
-        <p>The longer the flight, the more your seat matters. ✈️ Long-haul Business Class fares start from $1,679* round-trip with the No-Jet-Lag Collection. Fly to Singapore, Tokyo, Dubai, Bali, Sydney &amp; beyond, with lie-flat seats and more space to rest, dine, and recharge. Save up to 60% on select routes.</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>The longer the flight, the more your seat matters. ✈️ Long-haul Business Class fares start from $1,679* round-trip with the No-Jet-Lag Collection. Fly to Singapore, Tokyo, Dubai, Bali, Sydney &amp; beyond, with lie-flat seats and more space to rest, dine, and recharge. Save up to 60% on select routes.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <a class="promo" href="https://www.business-class.com/promo/united-airlines-business-class-august?utm_source=linkinbio&amp;utm_medium=social&amp;utm_campaign=united_airlines_aug&amp;utm_content=aug20" target="_blank" rel="noopener">
+      <a class="promo" href="https://www.business-class.com/promo/united-airlines-business-class-august?utm_source=linkinbio&amp;utm_medium=social&amp;utm_campaign=united_airlines_aug&amp;utm_content=aug20" data-added="2026-08-20" target="_blank" rel="noopener">
         <img src="assets/promos/united-airlines-business-class-august.jpg" alt="United Airlines aircraft flying over mountains promoting Business Class special fares" width="1200" height="675" loading="lazy">
-        <p>United Airlines Business Class special fares are here. ✈️ Round-trip fares start from $845*, with exclusive prices to Cancún, Honolulu, Tokyo, Rome, and destinations across Europe, Asia, Australia, the Caribbean &amp; beyond. 🌎 Save up to 60% on select routes while availability lasts.</p>
+        <div class="body">
+          <span class="badge">New</span>
+          <p>United Airlines Business Class special fares are here. ✈️ Round-trip fares start from $845*, with exclusive prices to Cancún, Honolulu, Tokyo, Rome, and destinations across Europe, Asia, Australia, the Caribbean &amp; beyond. 🌎 Save up to 60% on select routes while availability lasts.</p>
+          <span class="more">See fares &rarr;</span>
+        </div>
       </a>
-      <nav class="social">
-      <a href="https://x.com/businessclasson" target="_blank" rel="noopener" aria-label="Twitter"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9.332 6.928L14.544 1h-1.235L8.783 6.147 5.17 1H1l5.466 7.784L1 15h1.235l4.78-5.436L10.83 15H15L9.332 6.928zM7.64 8.852l-.554-.775L2.68 1.91h1.897l3.556 4.977.554.775 4.622 6.47h-1.897L7.64 8.852z"/></svg></a>
-      <a href="https://www.facebook.com/onbusinessclass" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M16 8.049C16 3.604 12.418 0 8 0S0 3.604 0 8.049C0 12.066 2.925 15.396 6.75 16v-5.624H4.719V8.049H6.75V6.276c0-2.018 1.194-3.132 3.022-3.132.875 0 1.79.157 1.79.157v1.981h-1.008c-.994 0-1.304.62-1.304 1.257v1.51h2.219l-.355 2.327H9.25V16c3.825-.604 6.75-3.934 6.75-7.951z"/></svg></a>
-      <a href="https://www.threads.com/@onbusinessclass" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7.668.304a8.87 8.87 0 00-1.324.16c-1.687.347-2.997 1.237-3.87 2.63-.065.103-.12.196-.204.347a9.517 9.517 0 00-.242.494 8.666 8.666 0 00-.569 1.853 12.46 12.46 0 00-.044 4.275c.203 1.203.579 2.212 1.137 3.06a5.637 5.637 0 002.75 2.209c.71.27 1.49.42 2.39.46.324.015.67.008 1.05-.02 1.636-.12 2.867-.65 3.893-1.675.592-.592.986-1.267 1.177-2.023.058-.228.094-.442.116-.694.012-.147.012-.51 0-.655-.075-.848-.348-1.538-.85-2.143a4.817 4.817 0 00-.475-.476 4.76 4.76 0 00-1.088-.676l-.09-.04-.008-.125c-.066-.86-.295-1.566-.693-2.124-.543-.761-1.4-1.184-2.491-1.226-.872-.035-1.638.183-2.257.64a3.134 3.134 0 00-.364.32 3.01 3.01 0 00-.365.441l-.034.05.188.129.535.367.368.25.02.014.068-.09c.372-.497.944-.757 1.663-.757.527 0 .958.12 1.275.358.344.258.568.661.684 1.232.011.054.02.104.02.11 0 .006-.015.006-.062-.002a8.818 8.818 0 00-1.989-.07c-.72.06-1.343.264-1.845.604-.249.168-.482.39-.65.621-.23.319-.367.669-.426 1.087-.02.144-.02.503.001.65.097.707.447 1.28 1.036 1.695.568.4 1.362.604 2.147.554 1.23-.079 2.12-.637 2.656-1.667a4.830 4.830 0 00.45-1.470.616.616 0 01.014-.083c.004-.007.03.006.09.045.178.116.315.226.46.372.394.395.605.857.67 1.463a3.43 3.43 0 01-.004.57c-.08.677-.375 1.264-.894 1.78-.715.711-1.562 1.106-2.667 1.243a7.504 7.504 0 01-2.462-.093c-1.946-.423-3.181-1.707-3.7-3.843-.278-1.145-.342-2.525-.177-3.808.234-1.814.91-3.162 1.994-3.975.7-.525 1.558-.837 2.597-.946a7.4 7.4 0 011.917.052c1.409.227 2.495.868 3.236 1.91.341.478.626 1.085.818 1.737a.606.606 0 00.047.132c.01 0 1.283-.34 1.29-.344.011-.007-.112-.41-.194-.637-.619-1.712-1.723-2.954-3.235-3.639C10.395.575 9.553.378 8.548.312a13.35 13.35 0 00-.88-.008zM9.243 8.27c.266.023.54.061.742.102l.08.016c.006 0-.005.13-.023.274-.066.518-.196.945-.386 1.265-.315.53-.797.791-1.518.826-.56.027-1.071-.123-1.394-.409a1.048 1.048 0 01-.058-1.526c.125-.132.25-.22.437-.31.29-.14.657-.222 1.11-.25.187-.01.835-.004 1.01.012z"/></svg></a>
-      </nav>
     </main>
   </div>
+  <script>
+    // "New" badge on promos added in the last 7 days (checked in the visitor's browser, so it expires on its own)
+    document.querySelectorAll(".promo[data-added]").forEach(function (el) {
+      var added = new Date(el.dataset.added + "T00:00:00");
+      if ((Date.now() - added) / 864e5 < 7) el.classList.add("is-new");
+    });
+  </script>
 </body>
 </html>
