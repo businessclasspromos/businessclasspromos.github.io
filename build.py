@@ -71,7 +71,7 @@ for i, p in enumerate(site["promos"]):
         <div class="body">
           <span class="badge">New</span>
           <p>{e(p['text'])}</p>
-          <span class="more" style="background:{btn_bg};color:{btn_fg}">See fares &rarr;</span>
+          <span class="more" style="background:{btn_bg};color:{btn_fg}">{e(p.get('button_label', 'See fares'))} &rarr;</span>
         </div>
       </a>""")
 

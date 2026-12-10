@@ -27,6 +27,15 @@
   ],
   "promos": [
     {
+      "id": "hotels-launch",
+      "added": "2026-12-10",
+      "title": "Introducing Hotel Booking on Business-Class.com",
+      "text": "🏨✨ We're launching Business-Class.com Hotels! Our new hotel-booking platform gives you exclusive member rates at 2M+ hotels worldwide, with savings of up to 50% on select stays. Sign up free, keep flights and hotels together in My Trip, and get 24/7 support from real specialists.",
+      "url": "https://hotels.business-class.com/?utm_source=linkinbio&utm_medium=social&utm_campaign=hotels_launch",
+      "image": "assets/promos/hotels-launch.jpg",
+      "button_label": "Explore hotels"
+    },
+    {
       "id": "one-way-sale-december",
       "added": "2026-12-10",
       "title": "Business Class One-Way Global Sale, from $1,349* one-way",
