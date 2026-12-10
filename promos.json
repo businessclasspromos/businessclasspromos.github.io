@@ -27,6 +27,16 @@
   ],
   "promos": [
     {
+      "id": "one-way-sale-december",
+      "added": "2026-12-10",
+      "title": "Business Class One-Way Global Sale, from $1,349* one-way",
+      "text": "✈️ Fly Business Class one-way from $1,349* and save up to 60% in our One-Way Global Sale. London, Paris, Tokyo and more from the U.S., with a dedicated travel advisor handling every detail for you.",
+      "url": "https://www.business-class.com/promo/one-way-sale-december?utm_source=linkinbio&utm_medium=social&utm_campaign=one_way_dec",
+      "image": "assets/promos/one-way-sale-december.jpg",
+      "button_color": "#94654f",
+      "button_text_color": "#ffffff"
+    },
+    {
       "id": "qatar-airways-business-class-sale-december",
       "added": "2026-12-08",
       "title": "Qatar Airways Business Class Exclusive Price Drop, from $3,089* round-trip",
