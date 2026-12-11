@@ -27,6 +27,16 @@
   ],
   "promos": [
     {
+      "id": "premium-calendar-january",
+      "added": "2026-12-13",
+      "title": "Premium Travel Calendar January Edition, one-way Business Class from $1,329*",
+      "text": "🎾✈️ January's biggest events, up to 60% off: one-way, all-inclusive Business Class fares from $1,329* to the Snow Polo World Cup, Venice Carnival, the Australian Open and more. Choose your event and your dedicated travel advisor will take care of the flights.",
+      "url": "https://www.business-class.com/promo/premium-calendar-january?utm_source=linkinbio&utm_medium=social&utm_campaign=premium_calendar_jan",
+      "image": "assets/promos/premium-calendar-january.jpg",
+      "button_color": "#94654f",
+      "button_text_color": "#ffffff"
+    },
+    {
       "id": "premium-travel-calendar-january-2027",
       "added": "2026-12-11",
       "title": "Premium Travel Calendar: January 2027 Edition",
