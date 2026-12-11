@@ -10,6 +10,7 @@ https://businessclasspromos.github.io/
 - Pushing to `main` publishes the page automatically (GitHub Pages, deploy from branch).
 - Each promo shows a "New" badge for 7 days after its `added` date (worked out in the visitor's browser), so `added` must be the real publish date.
 - The "See fares" button colour is picked automatically from the promo image. If it doesn't suit the banner (e.g. it misses the airline's brand colour), set `"button_color": "#rrggbb"` and `"button_text_color": "#ffffff"` on that promo. Check the colour after every new promo.
+- To schedule a promo, add it now with `"publish_at": "YYYY-MM-DDTHH:MM:SS+02:00"` (Chisinau time) and set `added` to that date. It stays hidden until then and appears on its own. Remove `publish_at` any time after it has passed.
 - The button says "See fares" by default. For promos that aren't flight fares (e.g. hotels), set `"button_label"` (e.g. `"Explore hotels"`).
 
 ## Adding a promo

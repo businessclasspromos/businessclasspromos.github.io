@@ -60,13 +60,14 @@ def accent_for(image_path):
 
 cards = []
 for i, p in enumerate(site["promos"]):
-    lazy = "" if i < 2 else ' loading="lazy"'
+    lazy = "" if i < 2 and not p.get("publish_at") else ' loading="lazy"'
+    sched = f' data-publish-at="{e(p["publish_at"])}"' if p.get("publish_at") else ""
     btn_bg, btn_fg = p.get("button_color") or accent_for(p["image"])[0], None
     if p.get("button_color"):
         btn_fg = p.get("button_text_color", "#ffffff")
     else:
         btn_bg, btn_fg = accent_for(p["image"])
-    cards.append(f"""      <a class="promo" href="{e(p['url'])}" data-added="{e(p['added'])}" {LINK_ATTRS}>
+    cards.append(f"""      <a class="promo" href="{e(p['url'])}" data-added="{e(p['added'])}"{sched} {LINK_ATTRS}>
         <img src="{e(p['image'])}" alt="{e(p['title'])}" width="1200" height="675"{lazy}>
         <div class="body">
           <span class="badge">New</span>
@@ -136,6 +137,8 @@ page = f"""<!DOCTYPE html>
     .badge {{ display: none; margin-bottom: 10px; padding: 2px 8px; border: 1.5px solid #1a7f37; border-radius: 4px;
               background: transparent; color: #1a7f37; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }}
     .promo.is-new .badge {{ display: inline-block; }}
+    .promo[data-publish-at] {{ display: none; }}
+    .promo[data-publish-at].is-live {{ display: flex; }}
     .social {{ display: flex; justify-content: center; flex-wrap: wrap; margin-top: 12px; }}
     .social a {{ color: #232323; padding: 6px 12px; }}
     .social svg {{ width: 26px; height: 26px; fill: currentColor; }}
@@ -161,6 +164,10 @@ page = f"""<!DOCTYPE html>
   </div>
   <script>
     // "New" badge on promos added in the last 7 days (checked in the visitor's browser, so it expires on its own)
+    // Scheduled promos stay hidden until their publish_at time
+    document.querySelectorAll(".promo[data-publish-at]").forEach(function (el) {{
+      if (Date.now() >= Date.parse(el.dataset.publishAt)) el.classList.add("is-live");
+    }});
     document.querySelectorAll(".promo[data-added]").forEach(function (el) {{
       var added = new Date(el.dataset.added + "T00:00:00");
       if ((Date.now() - added) / 864e5 < 7) el.classList.add("is-new");

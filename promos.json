@@ -34,7 +34,8 @@
       "url": "https://www.business-class.com/promo/premium-calendar-january?utm_source=linkinbio&utm_medium=social&utm_campaign=premium_calendar_jan",
       "image": "assets/promos/premium-calendar-january.jpg",
       "button_color": "#94654f",
-      "button_text_color": "#ffffff"
+      "button_text_color": "#ffffff",
+      "publish_at": "2026-12-13T18:00:00+02:00"
     },
     {
       "id": "premium-travel-calendar-january-2027",

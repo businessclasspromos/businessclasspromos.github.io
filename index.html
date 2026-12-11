@@ -49,6 +49,8 @@
     .badge { display: none; margin-bottom: 10px; padding: 2px 8px; border: 1.5px solid #1a7f37; border-radius: 4px;
               background: transparent; color: #1a7f37; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
     .promo.is-new .badge { display: inline-block; }
+    .promo[data-publish-at] { display: none; }
+    .promo[data-publish-at].is-live { display: flex; }
     .social { display: flex; justify-content: center; flex-wrap: wrap; margin-top: 12px; }
     .social a { color: #232323; padding: 6px 12px; }
     .social svg { width: 26px; height: 26px; fill: currentColor; }
@@ -72,8 +74,8 @@
         </div>
       </header>
       <a class="cta" href="https://www.business-class.com/?utm_source=buffer&amp;utm_medium=social&amp;utm_campaign=bio&amp;utm_content=june10" target="_blank" rel="noopener">Find your next Business Class flight</a>
-      <a class="promo" href="https://www.business-class.com/promo/premium-calendar-january?utm_source=linkinbio&amp;utm_medium=social&amp;utm_campaign=premium_calendar_jan" data-added="2026-12-13" target="_blank" rel="noopener">
-        <img src="assets/promos/premium-calendar-january.jpg" alt="Premium Travel Calendar January Edition, one-way Business Class from $1,329*" width="1200" height="675">
+      <a class="promo" href="https://www.business-class.com/promo/premium-calendar-january?utm_source=linkinbio&amp;utm_medium=social&amp;utm_campaign=premium_calendar_jan" data-added="2026-12-13" data-publish-at="2026-12-13T18:00:00+02:00" target="_blank" rel="noopener">
+        <img src="assets/promos/premium-calendar-january.jpg" alt="Premium Travel Calendar January Edition, one-way Business Class from $1,329*" width="1200" height="675" loading="lazy">
         <div class="body">
           <span class="badge">New</span>
           <p>🎾✈️ January&#x27;s biggest events, up to 60% off: one-way, all-inclusive Business Class fares from $1,329* to the Snow Polo World Cup, Venice Carnival, the Australian Open and more. Choose your event and your dedicated travel advisor will take care of the flights.</p>
@@ -283,6 +285,10 @@ Your South Pacific journey now starts with a little more inside access.</p>
   </div>
   <script>
     // "New" badge on promos added in the last 7 days (checked in the visitor's browser, so it expires on its own)
+    // Scheduled promos stay hidden until their publish_at time
+    document.querySelectorAll(".promo[data-publish-at]").forEach(function (el) {
+      if (Date.now() >= Date.parse(el.dataset.publishAt)) el.classList.add("is-live");
+    });
     document.querySelectorAll(".promo[data-added]").forEach(function (el) {
       var added = new Date(el.dataset.added + "T00:00:00");
       if ((Date.now() - added) / 864e5 < 7) el.classList.add("is-new");
