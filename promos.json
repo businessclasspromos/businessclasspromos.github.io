@@ -27,6 +27,14 @@
   ],
   "promos": [
     {
+      "id": "non-stop-december-sale",
+      "added": "2026-12-15",
+      "title": "Business Class Non-Stop Price Drop, from $2,745* round trip",
+      "text": "✈️ Skip the layover: non-stop round-trip Business Class fares from $2,745* with savings of up to 60%. Fly direct from major U.S. airports to Amsterdam, Paris, Tokyo and more, with a dedicated travel advisor taking care of every detail.",
+      "url": "https://www.business-class.com/promo/non-stop-december-sale?utm_source=linkinbio&utm_medium=social&utm_campaign=nonstops_dec",
+      "image": "assets/promos/non-stop-december-sale.jpg"
+    },
+    {
       "id": "premium-calendar-january",
       "added": "2026-12-13",
       "title": "Premium Travel Calendar January Edition, one-way Business Class from $1,329*",
@@ -34,8 +42,7 @@
       "url": "https://www.business-class.com/promo/premium-calendar-january?utm_source=linkinbio&utm_medium=social&utm_campaign=premium_calendar_jan",
       "image": "assets/promos/premium-calendar-january.jpg",
       "button_color": "#94654f",
-      "button_text_color": "#ffffff",
-      "publish_at": "2026-12-13T18:00:00+02:00"
+      "button_text_color": "#ffffff"
     },
     {
       "id": "premium-travel-calendar-january-2027",
