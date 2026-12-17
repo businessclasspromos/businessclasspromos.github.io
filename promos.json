@@ -27,6 +27,16 @@
   ],
   "promos": [
     {
+      "id": "lie-flat-business-class-seat-sale",
+      "added": "2026-12-17",
+      "title": "Business Class Lie-Flat Seat Sale, from $2,875* round trip",
+      "text": "🛏️ Stretch out on your next long-haul flight: round-trip lie-flat Business Class from the USA starts at $2,875*, with up to 60% off fares to Tokyo, Dubai and more. A dedicated travel advisor handles every detail. ✈️",
+      "url": "https://www.business-class.com/promo/lie-flat-business-class-seat-sale?utm_source=linkinbio&utm_medium=social&utm_campaign=lieflat_dec",
+      "image": "assets/promos/lie-flat-business-class-seat-sale.jpg",
+      "button_color": "#2e2b80",
+      "button_text_color": "#ffffff"
+    },
+    {
       "id": "non-stop-december-sale",
       "added": "2026-12-15",
       "title": "Business Class Non-Stop Price Drop, from $2,745* round trip",
