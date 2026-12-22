@@ -27,6 +27,16 @@
   ],
   "promos": [
     {
+      "id": "business-class-bucket-list-2027",
+      "added": "2026-12-22",
+      "title": "2027 Travel Bucket List, Business Class from $2,969* round trip",
+      "text": "✨ Make 2027 the year you finally take that trip! Save up to 60% on select round-trip Business Class fares to 12 bucket list destinations, from Tokyo and Rome to Bali and Sydney. Fares start from $2,969*, and a dedicated travel advisor will help you plan the rest.",
+      "url": "https://www.business-class.com/promo/business-class-bucket-list-2027?utm_source=linkinbio&utm_medium=social&utm_campaign=bucket_list_27",
+      "image": "assets/promos/business-class-bucket-list-2027.jpg",
+      "button_color": "#94654f",
+      "button_text_color": "#ffffff"
+    },
+    {
       "id": "lie-flat-business-class-seat-sale",
       "added": "2026-12-17",
       "title": "Business Class Lie-Flat Seat Sale, from $2,875* round trip",
