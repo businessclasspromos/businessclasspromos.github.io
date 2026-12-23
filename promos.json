@@ -27,6 +27,17 @@
   ],
   "promos": [
     {
+      "id": "end-of-the-year-business-class-clearance",
+      "added": "2026-12-29",
+      "publish_at": "2026-12-29T00:00:00+02:00",
+      "title": "End-of-Year Business Class One-Way Clearance, from $1,345* one-way",
+      "text": "🎆✈️ End the year on a high note: one-way Business Class fares from $1,345*, with savings of up to 60% on select routes from the U.S. to London, Paris, Tokyo and more. A dedicated travel advisor is with you from search to booking, so grab your fare before it's gone.",
+      "url": "https://www.business-class.com/promo/end-of-the-year-business-class-clearance?utm_source=linkinbio&utm_medium=social&utm_campaign=end_of_year_clearance",
+      "image": "assets/promos/end-of-the-year-business-class-clearance.jpg",
+      "button_color": "#94654f",
+      "button_text_color": "#ffffff"
+    },
+    {
       "id": "business-class-bucket-list-2027",
       "added": "2026-12-22",
       "title": "2027 Travel Bucket List, Business Class from $2,969* round trip",
